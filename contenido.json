@@ -1,0 +1,472 @@
+{
+ "days": [
+  {
+   "date": "2026-12-28",
+   "news": {
+    "title": "En el Banco Central no todos votaron lo mismo",
+    "what": "La minuta de la reunión de diciembre, publicada el 23, muestra tres posturas. Cuatro consejeros votaron por subir la tasa 0,25 puntos, hasta 4,75%. El vicepresidente, Alberto Naudon, votó por subirla 0,5. Y varios consideraron razonable no moverla, porque la demanda interna está débil.",
+    "q": "Inflación de 4,8% y desempleo de 10%. ¿Mantienes, subes 0,25 o subes 0,5? Da una razón.",
+    "concept": "Expectativas de inflación",
+    "def": "Si la gente cree que los precios seguirán subiendo, pide mejores salarios y sube sus propios precios, y la inflación se alimenta sola. Subir la tasa busca frenar el gasto y también convencer de que el Banco Central cumplirá su meta de 3%.",
+    "who": "Pierde quien necesita un crédito nuevo o debe a tasa variable, y quien busca trabajo si la economía se enfría. Gana quien tiene ahorros que pagan interés. Si la inflación baja, el alivio llega a todos, pero no por igual.",
+    "obj": "El alza viene sobre todo de los combustibles. La tasa no baja el precio del petróleo, y con desempleo de 10% podría costar más de lo que ayuda.",
+    "source": "Banco Central, minuta de la RPM de diciembre de 2026",
+    "url": "https://www.bcentral.cl/documents/d/banco-central/minuta-rpm-diciembre-2026-pdf",
+    "date": "Publicada el 23 de diciembre de 2026"
+   },
+   "card": {
+    "type": "mc",
+    "q": "El petróleo sube por un conflicto externo. ¿Qué le pasa en el corto plazo a un país que lo importa, como Chile?",
+    "options": [
+     "Suben los precios y también la actividad",
+     "Suben los precios y cae la actividad",
+     "Bajan los precios y cae la actividad",
+     "Suben los precios y la actividad no cambia"
+    ],
+    "answer": 1,
+    "explain": "Es un shock de oferta negativo. Producir y transportar cuesta más, así que suben los precios y se produce menos. Por eso es tan difícil para un banco central: si sube la tasa enfría más la actividad, y si no la sube arriesga que la inflación se contagie."
+   },
+   "word": {
+    "term": "Ancladas",
+    "def": "Se dice de las expectativas de inflación cuando la gente sigue creyendo que volverá a la meta, aunque hoy esté alta. Lo contrario es que se desanclen.",
+    "ex": "Ejemplo: \"Las expectativas a dos años siguen ancladas cerca de 3%\"."
+   },
+   "pod": {
+    "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
+    "show": "The Indicator, en inglés",
+    "len": "8 minutos",
+    "url": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593",
+    "q": "De los tres candidatos a indicador del año, ¿cuál golpeó más a los hogares chilenos de menores ingresos?"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "news": {
+    "title": "El tope a las bencinas termina en abril",
+    "what": "El MEPCO suaviza las alzas de los combustibles ajustando el impuesto específico. Una ley de noviembre le puso topes transitorios, que rigen hasta el 7 de abril de 2027. Los topes no congelan el precio en el surtidor. Después vuelven las reglas habituales, sin un alza automática.",
+    "q": "¿A quién ayuda más contener el precio de la bencina: a los hogares de altos ingresos o a los de bajos ingresos? Explica por qué.",
+    "concept": "Incidencia de un subsidio",
+    "def": "Es preguntarse quién recibe de verdad el beneficio de una medida, más allá de a quién dice ayudar. Hay un efecto directo, sobre quien carga bencina, y uno indirecto, sobre lo que se encarece al transportarlo, como los alimentos.",
+    "who": "En pesos, el beneficio directo es mayor para quien más bencina consume, que suele tener auto e ingresos más altos. El indirecto importa más a los hogares de menores ingresos, porque los alimentos pesan más en su presupuesto. El costo lo paga el Fisco, que recauda menos.",
+    "obj": "Una transferencia directa a los hogares vulnerables podría proteger mejor con los mismos recursos. A favor del tope: actúa rápido y evita que el alza se contagie a otros precios.",
+    "source": "Redimin, vencimiento de los topes del MEPCO",
+    "url": "https://www.redimin.cl/vencen-los-topes-transitorios-del-mepco-para-bencinas-y-diesel-en-abril-de-2027-sin-un-alza-automatica",
+    "date": "Publicada el 28 de diciembre de 2026"
+   },
+   "card": {
+    "type": "dato",
+    "q": "¿Cuál fue la tasa de desempleo de las mujeres en Chile entre agosto y octubre de 2026?",
+    "unit": "%",
+    "answer": 10.7,
+    "tol": 0.5,
+    "explain": "El promedio nacional fue 10,0%, y el de los hombres 9,4%. Un promedio esconde a quién golpea más un mal año, que es justo tu tema. La informalidad también es mayor entre las mujeres: 29,3%, contra 25,2% en los hombres.",
+    "source": "The Clinic, con datos del INE",
+    "url": "https://www.theclinic.cl/2026/11/27/desempleo-no-da-tregua-y-sube-al-10-en-el-trimestre-agosto-octubre-aumenta-desocupacion-femenina-e-informalidad/"
+   },
+   "word": {
+    "term": "Regresivo",
+    "def": "Se dice de un impuesto o una medida que pesa proporcionalmente más sobre quienes tienen menos ingresos. Lo contrario es progresivo.",
+    "ex": "Ejemplo: \"Un impuesto a los alimentos es regresivo, porque los hogares pobres gastan en comida una parte mayor de su ingreso\"."
+   },
+   "pod": {
+    "title": "Consumers are mad as hell and aren't going to take it anymore",
+    "show": "The Indicator, en inglés",
+    "len": "10 minutos",
+    "url": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593",
+    "q": "Si un producto trae menos cantidad al mismo precio, ¿subió su precio? ¿Cómo debería registrarlo el IPC?"
+   }
+  }
+ ],
+ "recs": [
+  {
+   "id": "t-fmi-dist",
+   "kind": "texto",
+   "title": "Monetary Policy's Distributional Effects",
+   "by": "Budina, Fratto, Igan y Poirson, FMI. Artículo breve, en inglés",
+   "why": "Quién gana y quién pierde cuando baja la tasa. Es la mejor puerta de entrada a tu tema.",
+   "url": "https://www.imf.org/en/publications/fandd/issues/2021/06/distributional-effects-of-monetary-policy-budina-fratto-igan-poirson/index.md"
+  },
+  {
+   "id": "t-fmi-fiscal",
+   "kind": "texto",
+   "title": "La política fiscal puede ayudar a moderar la inflación y proteger a los más vulnerables",
+   "by": "Gaspar y otros, FMI. Artículo breve, en español",
+   "why": "Cómo bajar la inflación sin que la cuenta la paguen los hogares pobres.",
+   "url": "https://imf.org/es/blogs/articles/2023/04/03/fiscal-policy-can-help-tame-inflation-and-protect-the-most-vulnerable"
+  },
+  {
+   "id": "t-hank",
+   "kind": "texto",
+   "title": "The Very Model of Modern Monetary Policy",
+   "by": "Kaplan, Moll y Violante, FMI. Unas 950 palabras, en inglés",
+   "why": "Por qué los bancos centrales empezaron a mirar la desigualdad para entender sus propias decisiones.",
+   "url": "https://www.imf.org/en/Publications/fandd/issues/2023/03/modern-monetary-policy-kaplan-moll-violante"
+  },
+  {
+   "id": "t-pnud",
+   "kind": "texto",
+   "title": "Desiguales",
+   "by": "PNUD Chile. Parte por la sinopsis, en español",
+   "why": "Cómo se vive la desigualdad en Chile, más allá del ingreso.",
+   "url": "https://www.undp.org/es/node/268111"
+  },
+  {
+   "id": "t-bcch",
+   "kind": "texto",
+   "title": "Inflación por nivel de ingreso en Chile",
+   "by": "Martínez, Banco Central de Chile. Lee introducción, gráficos y conclusión",
+   "why": "Mide lo que más te interesa con datos chilenos: entre 2009 y 2023, los hogares de menores ingresos acumularon más inflación.",
+   "url": "https://www.bcentral.cl/contenido/-/detalle/publicaciones/investigacion-economica/documento-de-trabajo-1076"
+  },
+  {
+   "id": "t-banrep",
+   "kind": "texto",
+   "title": "Mitos sobre política monetaria y desigualdad",
+   "by": "Banco de la República, Colombia. En español",
+   "why": "La mirada de un banco central latinoamericano sobre si subir la tasa empeora la desigualdad.",
+   "url": "https://banrep.gov.co/es/publicaciones-investigaciones/documentos-tecnicos-presentaciones/mitos-monetaria-desigualdad"
+  },
+  {
+   "id": "t-keynes",
+   "kind": "texto",
+   "title": "Teoría general, capítulo 24",
+   "by": "Keynes. Parte por la sección I, unas 700 palabras, en inglés",
+   "why": "Las dos fallas del capitalismo según Keynes: el desempleo y la distribución injusta del ingreso.",
+   "url": "https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch24.htm"
+  },
+  {
+   "id": "t-hayek",
+   "kind": "texto",
+   "title": "The Use of Knowledge in Society",
+   "by": "Hayek. Ensayo completo, en inglés",
+   "why": "El mejor argumento contra la planificación central. Léelo aunque no estés de acuerdo, sobre todo si no lo estás.",
+   "url": "https://www.econlib.org/library/Essays/hykKnw.html"
+  },
+  {
+   "id": "t-edwards",
+   "kind": "texto",
+   "title": "The Chicago Boys and the Chilean Neoliberal Project",
+   "by": "Sebastian Edwards. Capítulo 5 de su libro, en inglés",
+   "why": "La reunión de Friedman con Pinochet en 1975 y el tratamiento de shock contra la inflación.",
+   "url": "https://www.promarket.org/2023/05/27/the-chicago-boys-and-the-chilean-neoliberal-project/"
+  },
+  {
+   "id": "t-pobres",
+   "kind": "texto",
+   "title": "The Economic Lives of the Poor",
+   "by": "Banerjee y Duflo. 27 páginas, en inglés",
+   "why": "En qué gastan y cómo trabajan los hogares más pobres de 13 países. Derriba varios prejuicios.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2638067"
+  },
+  {
+   "id": "t-corak",
+   "kind": "texto",
+   "title": "Income Inequality, Equality of Opportunity, and Intergenerational Mobility",
+   "by": "Miles Corak. En inglés",
+   "why": "Por qué en los países más desiguales pesa más la familia en que naciste.",
+   "url": "https://docs.iza.org/dp7520.pdf"
+  },
+  {
+   "id": "t-smith",
+   "kind": "texto",
+   "title": "La riqueza de las naciones, libro I, capítulo 1",
+   "by": "Adam Smith. Unos 30 minutos, en inglés",
+   "why": "La fábrica de alfileres. El punto de partida de la economía, en su texto original.",
+   "url": "https://www.econlib.org/book-chapters/chapter-b-i-ch-1-of-the-division-of-labor/"
+  },
+  {
+   "id": "p-zahler",
+   "kind": "podcast",
+   "title": "Roberto Zahler: trayectoria, experiencias y reflexiones sobre Chile",
+   "by": "Políticas públicas en diálogo, U. Alberto Hurtado. 28 minutos, en español",
+   "why": "Un expresidente del Banco Central cuenta cómo se bajó la inflación en los 90.",
+   "url": "https://open.spotify.com/episode/2shX9F5TNd0iRjOkZ7q7it"
+  },
+  {
+   "id": "p-pobres",
+   "kind": "podcast",
+   "title": "How the BLS underestimates food inflation for low-income families",
+   "by": "The Indicator, NPR. En inglés, con transcripción",
+   "why": "Por qué el IPC puede esconder que a los hogares pobres les suben más los precios.",
+   "url": "https://www.npr.org/transcripts/1092447326"
+  },
+  {
+   "id": "p-chi1",
+   "kind": "podcast",
+   "title": "The Chicago Boys, Part I",
+   "by": "Planet Money, NPR. En inglés",
+   "why": "Allende, la Universidad de Chicago y la pelea entre dos ideas de economía.",
+   "url": "https://www.npr.org/sections/money/2019/04/10/711918772/episode-905-the-chicago-boys-part-i"
+  },
+  {
+   "id": "p-chi2",
+   "kind": "podcast",
+   "title": "The Chicago Boys, Part II",
+   "by": "Planet Money, NPR. En inglés",
+   "why": "Qué pasó cuando la dictadura les entregó la economía, y a qué costo humano.",
+   "url": "https://www.npr.org/sections/money/2019/04/12/712817739/episode-906-the-chicago-boys-part-ii"
+  },
+  {
+   "id": "p-growth",
+   "kind": "podcast",
+   "title": "Growth up, prices up",
+   "by": "VoxTalks Economics. 27 minutos, en inglés, noviembre de 2026",
+   "why": "Crecimiento e inflación de la energía en Europa. Compáralo con lo que pasa en Chile.",
+   "url": "https://podcasts.apple.com/us/podcast/growth-up-prices-up/id1413723815?i=1000803105155"
+  },
+  {
+   "id": "p-turquia",
+   "kind": "podcast",
+   "title": "Inflation and the polarisation of reality",
+   "by": "VoxTalks Economics. 26 minutos, en inglés, noviembre de 2026",
+   "why": "Cómo el noticiero que ves cambia la inflación que esperas.",
+   "url": "https://podcasts.apple.com/us/podcast/inflation-and-the-polarisation-of-reality/id1413723815?i=1000801713301"
+  },
+  {
+   "id": "p-friends",
+   "kind": "podcast",
+   "title": "How Much Are the Right Friends Worth?",
+   "by": "People I (Mostly) Admire, con Raj Chetty. En inglés",
+   "why": "Qué explica que un niño pobre deje de serlo. Los datos apuntan a con quién se junta.",
+   "url": "https://freakonomics.com/podcast/how-much-are-the-right-friends-worth/"
+  },
+  {
+   "id": "p-ineq",
+   "kind": "podcast",
+   "title": "Is Income Inequality Inevitable?",
+   "by": "Freakonomics Radio, con Deaton, Banerjee y Cowen. En inglés, con transcripción",
+   "why": "Economistas que no piensan igual discuten si la desigualdad se puede evitar.",
+   "url": "https://freakonomics.com/podcast/is-income-inequality-inevitable-earth-2-0-series/"
+  },
+  {
+   "id": "p-deaton",
+   "kind": "podcast",
+   "title": "Angus Deaton on Inequality, Trade, and the Robin Hood Principle",
+   "by": "EconTalk. En inglés",
+   "why": "Un Nobel duda de una idea que parece obvia: que ayudar siempre es transferir a los más pobres.",
+   "url": "https://www.econtalk.org/angus-deaton-on-inequality-trade-and-the-robin-hood-principle/"
+  },
+  {
+   "id": "p-moll",
+   "kind": "podcast",
+   "title": "Ben Moll on the Basics of HANK Models",
+   "by": "Macro Musings. 59 minutos, en inglés, difícil",
+   "why": "La versión larga del artículo de Kaplan, Moll y Violante. Déjalo para después de leerlo.",
+   "url": "https://podcasts.apple.com/us/podcast/ben-moll-on-the-basics-of-hank-models-and-how-they/id1099277290?i=1000467841108"
+  },
+  {
+   "id": "l-repensar",
+   "kind": "libro",
+   "title": "Repensar la pobreza",
+   "by": "Banerjee y Duflo. 480 páginas, en español",
+   "why": "Si compras uno solo, que sea este. Cada capítulo se lee por separado.",
+   "url": "https://www.casadellibro.com/libro-repensar-la-pobreza/9788430629077/18283515"
+  },
+  {
+   "id": "l-piketty",
+   "kind": "libro",
+   "title": "Una breve historia de la igualdad",
+   "by": "Thomas Piketty. 296 páginas, en español",
+   "why": "El Piketty corto: cómo se ha reducido la desigualdad y con qué políticas.",
+   "url": "https://www.planetadelibros.com/libro-una-breve-historia-de-la-igualdad/339052"
+  },
+  {
+   "id": "l-chile",
+   "kind": "libro",
+   "title": "The Chile Project",
+   "by": "Sebastian Edwards. 376 páginas, en inglés",
+   "why": "El modelo chileno desde los Chicago Boys hasta su crisis. Lee antes el capítulo gratis.",
+   "url": "https://press.princeton.edu/books/hardcover/9780691208626/the-chile-project"
+  }
+ ],
+ "informes": {
+  "2026-12": "Voto sobre la tasa: ¿habrías subido a 4,75%?",
+  "2027-01": "¿Quién paga la cotización del empleador?",
+  "2027-02": "¿A quién golpea más un alza de los combustibles?",
+  "2027-03": "¿Cuánto reducen la desigualdad las transferencias del Estado?",
+  "2027-04": "¿Cuánto reducen la desigualdad las transferencias del Estado?",
+  "2027-05": "¿Ayudó la subvención preferencial a los alumnos pobres?",
+  "2027-06": "¿Ayudó la subvención preferencial a los alumnos pobres?",
+  "2027-08": "¿Qué debería hacer Chile con el impuesto a las empresas?",
+  "2027-09": "¿Cómo aumentar la participación laboral femenina?",
+  "2027-10": "¿Debe el Banco Central preocuparse de la desigualdad?",
+  "2027-11": "Informe largo: inflación según nivel de ingreso",
+  "2027-12": "Informe largo: inflación según nivel de ingreso"
+ },
+ "reservaTarjetas": [
+  {
+   "type": "mc",
+   "q": "El Banco Central sube la tasa de interés. ¿A quién le conviene primero?",
+   "options": [
+    "A quien va a pedir un crédito hipotecario",
+    "A quien tiene ahorros en un depósito a plazo",
+    "A una empresa que quiere endeudarse para invertir",
+    "A quien busca trabajo en la construcción"
+   ],
+   "answer": 1,
+   "explain": "Una tasa más alta paga más por ahorrar y encarece endeudarse. Quien ya tiene ahorros gana. Quien necesita crédito pierde, y también puede perder quien trabaja en sectores que dependen del crédito."
+  },
+  {
+   "type": "error",
+   "q": "\"En los barrios con más policías hay más delitos. Por lo tanto, los policías causan delitos.\"",
+   "explain": "Es causalidad inversa: se envían más policías justamente donde ya había más delitos. Que dos cosas ocurran juntas no dice cuál causa a cuál."
+  },
+  {
+   "type": "mc",
+   "q": "La inflación baja de 5% a 3%. ¿Qué pasó con los precios?",
+   "options": [
+    "Bajaron 2%",
+    "Siguen subiendo, pero más lento",
+    "Volvieron al nivel del año anterior",
+    "Quedaron congelados"
+   ],
+   "answer": 1,
+   "explain": "La inflación mide la velocidad a la que suben los precios. Con 3% siguen subiendo, solo que más lento. Para que bajen tendría que haber inflación negativa, que se llama deflación."
+  },
+  {
+   "type": "error",
+   "q": "\"El sueldo promedio de la empresa subió, así que todos sus trabajadores ganan más.\"",
+   "explain": "El promedio puede subir porque aumentó mucho el sueldo de unos pocos, o porque despidieron a quienes ganaban menos. Para saber qué pasó con la mayoría hay que mirar la mediana y la distribución."
+  },
+  {
+   "type": "mc",
+   "q": "Sube fuerte el precio de los alimentos y nada más. ¿Qué hogares pierden una parte mayor de su poder de compra?",
+   "options": [
+    "Los de mayores ingresos, porque gastan más pesos en comida",
+    "Los de menores ingresos, porque la comida pesa más en su presupuesto",
+    "Todos por igual, porque el precio es el mismo",
+    "Ninguno, si el IPC total no cambia"
+   ],
+   "answer": 1,
+   "explain": "Los hogares de mayores ingresos gastan más pesos en comida, pero es una parte menor de su presupuesto. Lo que importa para el poder de compra es el peso en el gasto total."
+  },
+  {
+   "type": "error",
+   "q": "\"El beneficio llegó a familias que ya estaban mejorando y después les fue mejor. El programa funcionó.\"",
+   "explain": "Falta el contrafactual: qué habría pasado sin el programa. Si esas familias ya venían mejorando, parte del cambio habría ocurrido igual. Hay que compararlas con otras parecidas que no lo recibieron."
+  },
+  {
+   "type": "mc",
+   "q": "Un impuesto cobra $1.000 al mes a cada hogar, sin importar su ingreso. ¿Cómo es?",
+   "options": [
+    "Progresivo",
+    "Proporcional",
+    "Regresivo",
+    "Neutral"
+   ],
+   "answer": 2,
+   "explain": "Es regresivo: $1.000 es una parte mayor del ingreso de un hogar pobre que de uno rico. Que todos paguen los mismos pesos no significa que el esfuerzo sea igual."
+  },
+  {
+   "type": "error",
+   "q": "\"El desempleo bajó, así que hay más personas trabajando.\"",
+   "explain": "No necesariamente. El desempleo cuenta solo a quienes buscan trabajo. Si muchas personas dejan de buscar, la tasa baja aunque no se haya creado ningún empleo. Hay que mirar también la ocupación y la participación."
+  },
+  {
+   "type": "mc",
+   "q": "Se fija un precio máximo del arriendo por debajo del precio de mercado. ¿Qué es lo más probable en el corto plazo?",
+   "options": [
+    "Más personas buscando que viviendas ofrecidas",
+    "Más viviendas ofrecidas que personas buscando",
+    "Nada, porque el precio lo define la ley",
+    "Suben los arriendos nuevos dentro del límite legal"
+   ],
+   "answer": 0,
+   "explain": "Con un precio bajo el de mercado, más personas quieren arrendar y a algunos dueños les conviene menos ofrecer. Gana quien ya tiene arriendo y pierde quien está buscando."
+  },
+  {
+   "type": "error",
+   "q": "\"Los países más felices comen más chocolate. Conviene subsidiar el chocolate para ser más felices.\"",
+   "explain": "Hay una tercera variable: el ingreso. Los países ricos pueden comprar más chocolate y también tienen otras cosas que mejoran el bienestar. El chocolate puede no tener ningún efecto."
+  },
+  {
+   "type": "mc",
+   "q": "Tu sueldo sube 4% y los precios suben 6%. ¿Qué pasó con tu sueldo real?",
+   "options": [
+    "Subió cerca de 4%",
+    "Subió cerca de 2%",
+    "Bajó cerca de 2%",
+    "No cambió"
+   ],
+   "answer": 2,
+   "explain": "El sueldo real es lo que puedes comprar. Se aproxima restando la inflación al aumento: 4 menos 6 es menos 2. Ganas más pesos, pero compras menos."
+  },
+  {
+   "type": "error",
+   "q": "\"Entrevistamos a dueños de empresas exitosas y todos tomaron riesgos. Arriesgarse lleva al éxito.\"",
+   "explain": "Es sesgo de supervivencia: no se entrevistó a quienes arriesgaron y quebraron. Si solo miras a quienes sobrevivieron, el riesgo siempre parece una buena idea."
+  }
+ ],
+ "reservaPalabras": [
+  {
+   "term": "Contrafactual",
+   "def": "Lo que habría pasado si no se hubiera aplicado una medida. No se puede observar, así que hay que estimarlo comparando con un grupo parecido.",
+   "ex": "Ejemplo: \"Sin un contrafactual, no sabemos si el bono redujo la pobreza\"."
+  },
+  {
+   "term": "Focalización",
+   "def": "Dirigir un beneficio solo a quienes cumplen ciertas condiciones, por ejemplo los hogares de menores ingresos. Lo contrario es universalidad.",
+   "ex": "Ejemplo: \"La focalización ahorra recursos, pero puede dejar fuera a familias que lo necesitan\"."
+  },
+  {
+   "term": "Incidencia",
+   "def": "Quién termina pagando un impuesto o recibiendo un beneficio en la práctica, más allá de lo que diga la ley.",
+   "ex": "Ejemplo: \"La incidencia del impuesto recae en los consumidores si la empresa sube el precio\"."
+  },
+  {
+   "term": "Costo de oportunidad",
+   "def": "Lo mejor a lo que renuncias cuando eliges algo.",
+   "ex": "Ejemplo: \"El costo de oportunidad de construir el estadio son los consultorios que no se construyeron\"."
+  },
+  {
+   "term": "Sesgo de selección",
+   "def": "Error que aparece cuando el grupo que se estudia no se parece al resto, porque algo influyó en quién entró.",
+   "ex": "Ejemplo: \"Comparar colegios sin mirar quién postula a cada uno tiene sesgo de selección\"."
+  },
+  {
+   "term": "Contracíclico",
+   "def": "Se dice de una política que empuja en contra de la situación económica: gasta más en las crisis y ahorra en las bonanzas.",
+   "ex": "Ejemplo: \"Un gasto fiscal contracíclico suaviza las recesiones\"."
+  },
+  {
+   "term": "Rigidez",
+   "def": "Dificultad de un precio o un sueldo para cambiar rápido, aunque cambien las condiciones.",
+   "ex": "Ejemplo: \"La rigidez de los sueldos hace que una caída de la demanda se note en despidos\"."
+  },
+  {
+   "term": "Externalidad",
+   "def": "Efecto de una decisión sobre personas que no participaron en ella y que el precio no considera.",
+   "ex": "Ejemplo: \"La contaminación de la fundición es una externalidad para los vecinos\"."
+  },
+  {
+   "term": "Mediana",
+   "def": "El valor que deja a la mitad de las personas por debajo y a la otra mitad por encima. A diferencia del promedio, no se mueve por unos pocos valores muy altos.",
+   "ex": "Ejemplo: \"La mediana de los ingresos describe mejor a un hogar típico que el promedio\"."
+  },
+  {
+   "term": "Transitorio",
+   "def": "Se dice de un cambio que se espera que dure poco. En inflación, define si conviene reaccionar o esperar.",
+   "ex": "Ejemplo: \"Si el alza de la bencina es transitoria, subir la tasa puede ser un exceso\"."
+  },
+  {
+   "term": "Riesgo moral",
+   "def": "Cambio de conducta de quien está protegido de las consecuencias de sus actos.",
+   "ex": "Ejemplo: \"Rescatar siempre a los bancos crea riesgo moral\"."
+  },
+  {
+   "term": "Poder adquisitivo",
+   "def": "Cantidad de bienes y servicios que se puede comprar con un ingreso.",
+   "ex": "Ejemplo: \"El sueldo subió, pero el poder adquisitivo cayó por la inflación\"."
+  },
+  {
+   "term": "Informalidad",
+   "def": "Trabajo sin contrato, cotizaciones ni protección legal, o empresas que operan sin registrarse.",
+   "ex": "Ejemplo: \"La informalidad deja a los trabajadores sin seguro de cesantía\"."
+  },
+  {
+   "term": "Rezago",
+   "def": "Tiempo que pasa entre una decisión y sus efectos.",
+   "ex": "Ejemplo: \"La política monetaria actúa con rezago, así que el Banco Central decide mirando el futuro\"."
+  }
+ ]
+}
