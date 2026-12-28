@@ -29,7 +29,9 @@
    "word": {
     "term": "Ancladas",
     "def": "Se dice de las expectativas de inflación cuando la gente sigue creyendo que volverá a la meta, aunque hoy esté alta. Lo contrario es que se desanclen.",
-    "ex": "Ejemplo: \"Las expectativas a dos años siguen ancladas cerca de 3%\"."
+    "ex": "Ejemplo: \"Las expectativas a dos años siguen ancladas cerca de 3%\".",
+    "sin": "Estables, firmes",
+    "uso": "Se usa con expectativas, casi nunca con precios. Decimos que las expectativas están ancladas."
    },
    "pod": {
     "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
@@ -66,7 +68,9 @@
    "word": {
     "term": "Regresivo",
     "def": "Se dice de un impuesto o una medida que pesa proporcionalmente más sobre quienes tienen menos ingresos. Lo contrario es progresivo.",
-    "ex": "Ejemplo: \"Un impuesto a los alimentos es regresivo, porque los hogares pobres gastan en comida una parte mayor de su ingreso\"."
+    "ex": "Ejemplo: \"Un impuesto a los alimentos es regresivo, porque los hogares pobres gastan en comida una parte mayor de su ingreso\".",
+    "sin": "Que pesa más a quien tiene menos",
+    "uso": "Se aplica a impuestos, tarifas y subsidios. No significa atrasado."
    },
    "pod": {
     "title": "Consumers are mad as hell and aren't going to take it anymore",
@@ -401,72 +405,525 @@
   {
    "term": "Contrafactual",
    "def": "Lo que habría pasado si no se hubiera aplicado una medida. No se puede observar, así que hay que estimarlo comparando con un grupo parecido.",
-   "ex": "Ejemplo: \"Sin un contrafactual, no sabemos si el bono redujo la pobreza\"."
+   "ex": "Ejemplo: \"Sin un contrafactual, no sabemos si el bono redujo la pobreza\".",
+   "sin": "Escenario alternativo",
+   "uso": "Úsala para pedir pruebas: ¿cuál es el contrafactual de esta medida?"
   },
   {
    "term": "Focalización",
    "def": "Dirigir un beneficio solo a quienes cumplen ciertas condiciones, por ejemplo los hogares de menores ingresos. Lo contrario es universalidad.",
-   "ex": "Ejemplo: \"La focalización ahorra recursos, pero puede dejar fuera a familias que lo necesitan\"."
+   "ex": "Ejemplo: \"La focalización ahorra recursos, pero puede dejar fuera a familias que lo necesitan\".",
+   "sin": "Selección de beneficiarios",
+   "uso": "Se usa con la preposición en: focalización en hogares vulnerables."
   },
   {
    "term": "Incidencia",
    "def": "Quién termina pagando un impuesto o recibiendo un beneficio en la práctica, más allá de lo que diga la ley.",
-   "ex": "Ejemplo: \"La incidencia del impuesto recae en los consumidores si la empresa sube el precio\"."
+   "ex": "Ejemplo: \"La incidencia del impuesto recae en los consumidores si la empresa sube el precio\".",
+   "sin": "Quién carga con el costo",
+   "uso": "En economía va con impuestos y subsidios: la incidencia recae en alguien."
   },
   {
    "term": "Costo de oportunidad",
    "def": "Lo mejor a lo que renuncias cuando eliges algo.",
-   "ex": "Ejemplo: \"El costo de oportunidad de construir el estadio son los consultorios que no se construyeron\"."
+   "ex": "Ejemplo: \"El costo de oportunidad de construir el estadio son los consultorios que no se construyeron\".",
+   "sin": "Lo que dejas de hacer",
+   "uso": "Sirve para comparar: nombra siempre la alternativa que se pierde."
   },
   {
    "term": "Sesgo de selección",
    "def": "Error que aparece cuando el grupo que se estudia no se parece al resto, porque algo influyó en quién entró.",
-   "ex": "Ejemplo: \"Comparar colegios sin mirar quién postula a cada uno tiene sesgo de selección\"."
+   "ex": "Ejemplo: \"Comparar colegios sin mirar quién postula a cada uno tiene sesgo de selección\".",
+   "sin": "Muestra poco representativa",
+   "uso": "Úsala para dudar de una comparación entre grupos que no partieron iguales."
   },
   {
    "term": "Contracíclico",
    "def": "Se dice de una política que empuja en contra de la situación económica: gasta más en las crisis y ahorra en las bonanzas.",
-   "ex": "Ejemplo: \"Un gasto fiscal contracíclico suaviza las recesiones\"."
+   "ex": "Ejemplo: \"Un gasto fiscal contracíclico suaviza las recesiones\".",
+   "sin": "Que compensa el ciclo",
+   "uso": "Acompaña a gasto o política. Lo contrario es procíclico."
   },
   {
    "term": "Rigidez",
    "def": "Dificultad de un precio o un sueldo para cambiar rápido, aunque cambien las condiciones.",
-   "ex": "Ejemplo: \"La rigidez de los sueldos hace que una caída de la demanda se note en despidos\"."
+   "ex": "Ejemplo: \"La rigidez de los sueldos hace que una caída de la demanda se note en despidos\".",
+   "sin": "Falta de flexibilidad",
+   "uso": "Se usa con precios y sueldos: rigidez salarial, rigidez de precios."
   },
   {
    "term": "Externalidad",
    "def": "Efecto de una decisión sobre personas que no participaron en ella y que el precio no considera.",
-   "ex": "Ejemplo: \"La contaminación de la fundición es una externalidad para los vecinos\"."
+   "ex": "Ejemplo: \"La contaminación de la fundición es una externalidad para los vecinos\".",
+   "sin": "Efecto sobre terceros",
+   "uso": "Puede ser negativa, como el humo, o positiva, como una vacuna."
   },
   {
    "term": "Mediana",
    "def": "El valor que deja a la mitad de las personas por debajo y a la otra mitad por encima. A diferencia del promedio, no se mueve por unos pocos valores muy altos.",
-   "ex": "Ejemplo: \"La mediana de los ingresos describe mejor a un hogar típico que el promedio\"."
+   "ex": "Ejemplo: \"La mediana de los ingresos describe mejor a un hogar típico que el promedio\".",
+   "sin": "Valor del medio",
+   "uso": "Prefiérela al promedio cuando hables de ingresos. No la confundas con media, que es el promedio."
   },
   {
    "term": "Transitorio",
    "def": "Se dice de un cambio que se espera que dure poco. En inflación, define si conviene reaccionar o esperar.",
-   "ex": "Ejemplo: \"Si el alza de la bencina es transitoria, subir la tasa puede ser un exceso\"."
+   "ex": "Ejemplo: \"Si el alza de la bencina es transitoria, subir la tasa puede ser un exceso\".",
+   "sin": "Pasajero, temporal",
+   "uso": "Es más formal que pasajero. Lo contrario es persistente."
   },
   {
    "term": "Riesgo moral",
    "def": "Cambio de conducta de quien está protegido de las consecuencias de sus actos.",
-   "ex": "Ejemplo: \"Rescatar siempre a los bancos crea riesgo moral\"."
+   "ex": "Ejemplo: \"Rescatar siempre a los bancos crea riesgo moral\".",
+   "sin": "Descuido por estar protegido",
+   "uso": "Es un término técnico: no acusa a nadie de inmoral."
   },
   {
    "term": "Poder adquisitivo",
    "def": "Cantidad de bienes y servicios que se puede comprar con un ingreso.",
-   "ex": "Ejemplo: \"El sueldo subió, pero el poder adquisitivo cayó por la inflación\"."
+   "ex": "Ejemplo: \"El sueldo subió, pero el poder adquisitivo cayó por la inflación\".",
+   "sin": "Poder de compra",
+   "uso": "Va con verbos como perder, mantener o recuperar."
   },
   {
    "term": "Informalidad",
    "def": "Trabajo sin contrato, cotizaciones ni protección legal, o empresas que operan sin registrarse.",
-   "ex": "Ejemplo: \"La informalidad deja a los trabajadores sin seguro de cesantía\"."
+   "ex": "Ejemplo: \"La informalidad deja a los trabajadores sin seguro de cesantía\".",
+   "sin": "Trabajo sin contrato ni cotizaciones",
+   "uso": "No es sinónimo de ilegal: vender en la feria puede ser informal y no ser un delito."
   },
   {
    "term": "Rezago",
    "def": "Tiempo que pasa entre una decisión y sus efectos.",
-   "ex": "Ejemplo: \"La política monetaria actúa con rezago, así que el Banco Central decide mirando el futuro\"."
+   "ex": "Ejemplo: \"La política monetaria actúa con rezago, así que el Banco Central decide mirando el futuro\".",
+   "sin": "Retraso, demora",
+   "uso": "Se usa con efectos: la medida actúa con un rezago de varios meses."
+  }
+ ],
+ "actualidad": [
+  {
+   "id": "2026-12-28-dolar",
+   "zone": "chile",
+   "date": "2026-12-28",
+   "title": "El dólar sube a cerca de $1.017",
+   "what": "Subió alrededor de 0,4% en el día, después de que Estados Unidos anunciara un ataque a instalaciones militares en La Habana. En momentos de tensión, muchos inversionistas compran dólares para protegerse. El cobre, en cambio, bajó.",
+   "why": "Un dólar más caro encarece lo importado, como la bencina y los celulares, y eso puede llegar a la inflación. A la vez favorece a quienes exportan.",
+   "concept": "Tipo de cambio",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.es/news/precio-del-dolar-en-chile-hoy-el-peso-chileno-cae-a-minimos-de-12-dias-tras-los-ataques-de-estados-unidos-a-cuba-202612281504"
+  },
+  {
+   "id": "2026-12-28-minimo",
+   "zone": "chile",
+   "date": "2026-12-28",
+   "title": "El sueldo mínimo sube el 1 de enero, pero falta la cifra",
+   "what": "Hoy es de $553.553. La ley lo reajusta según la inflación acumulada desde mayo hasta diciembre de 2026. Como falta conocer el IPC de diciembre, el monto oficial se fijará por decreto a más tardar el 15 de enero.",
+   "why": "Un reajuste igual a la inflación mantiene el poder de compra, no lo aumenta. Lo que alguien gana en pesos y lo que puede comprar son cosas distintas.",
+   "concept": "Salario real",
+   "source": "Mala Espina",
+   "url": "https://www.malaespinacheck.cl/pais/2026/12/28/sueldo-minimo-2027-cuanto-subira-en-enero-que-otros-montos-aumentaran-y-por-que-aun-no-hay-cifra-oficial/"
+  },
+  {
+   "id": "2026-12-27-rm",
+   "zone": "chile",
+   "date": "2026-12-27",
+   "title": "Santiago concentra casi la mitad de los desocupados",
+   "what": "Entre agosto y octubre había 489.539 personas desocupadas en la Región Metropolitana, 47,2% del total del país. La tasa regional fue de 10,5%, y la de las mujeres llegó a 10,8%. El INE publica el dato siguiente el miércoles 30, a las 9:00.",
+   "why": "El promedio nacional esconde diferencias entre regiones y entre hombres y mujeres. Mirarlas ayuda a decidir dónde poner los recursos.",
+   "concept": "Tasa de desempleo",
+   "source": "Duplos, con datos del INE",
+   "url": "https://duplos.cl/actualidad/desempleo-region-metropolitana-chile-sectores-mujeres-ine-proximo-informe-diciembre-2026/298170/2026/12/27/"
+  },
+  {
+   "id": "2026-12-01-imacec",
+   "zone": "chile",
+   "date": "2026-12-01",
+   "title": "La actividad cayó 1,7% en octubre",
+   "what": "El Imacec, que resume cada mes cuánto produce el país, bajó 1,7% frente a octubre de 2025. La minería cayó 7,2%. Poco después, el ministro de Economía reconoció que 2026 podría cerrar sin crecimiento.",
+   "why": "Actividad débil con inflación alta es la combinación más incómoda para un banco central: lo que ayuda a una cosa empeora la otra.",
+   "concept": "Imacec",
+   "source": "Banco Central de Chile",
+   "url": "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/imacec-octubre-2026"
+  },
+  {
+   "id": "2026-12-18-boj",
+   "zone": "mundo",
+   "date": "2026-12-18",
+   "title": "Japón lleva su tasa a 1,5%",
+   "what": "El Banco de Japón la subió con siete votos a favor y dos en contra. Los dos consejeros que se opusieron preferían esperar: uno quería ver mejor el efecto de las alzas anteriores, y al otro le preocupaba la incertidumbre.",
+   "why": "Japón pasó décadas con tasas cercanas a cero. Si allá suben, a sus inversionistas les conviene más dejar el dinero en casa, y eso puede encarecer el crédito en otros países.",
+   "concept": "Tasa de política monetaria",
+   "source": "Banco de Japón, en inglés",
+   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+  },
+  {
+   "id": "2026-12-17-bce",
+   "zone": "mundo",
+   "date": "2026-12-17",
+   "title": "Europa sube la tasa a 2,75%",
+   "what": "El Banco Central Europeo subió su tasa 0,25 puntos. Explicó que el alza de la energía que partió en marzo ha durado más de lo esperado, y ahora proyecta una inflación de 3,1% para 2026 y también para 2027.",
+   "why": "Es el mismo dilema de Chile: el alza viene de la energía, que la tasa no abarata. Lo que se busca es que no se contagie al resto de los precios.",
+   "concept": "Efectos de segunda vuelta",
+   "source": "Banco Central Europeo, en inglés",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  },
+  {
+   "id": "2026-12-17-boe",
+   "zone": "mundo",
+   "date": "2026-12-17",
+   "title": "Inglaterra no movió su tasa, por un solo voto",
+   "what": "El Banco de Inglaterra la dejó en 4% con cinco votos contra cuatro. La minoría quería subirla a 4,25%, porque la inflación era de 3,6% en noviembre y temía tener que subir más después.",
+   "why": "Con los mismos datos, nueve personas expertas se dividieron casi por la mitad. En economía, muchas decisiones dependen de qué riesgo te preocupa más.",
+   "concept": "Disyuntiva",
+   "source": "Banco de Inglaterra, en inglés",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?t=1217"
+  },
+  {
+   "id": "2026-12-09-fed",
+   "zone": "mundo",
+   "date": "2026-12-09",
+   "title": "Estados Unidos sube la tasa, por unanimidad",
+   "what": "La Reserva Federal la llevó a un rango de 4% a 4,25%, con doce votos a favor y ninguno en contra. Dijo que la economía crece con fuerza y que la inflación sigue sobre su meta de 2%. La minuta de esa reunión sale este miércoles.",
+   "why": "Cuando la tasa sube allá, invertir en dólares se vuelve más atractivo. Eso tiende a fortalecer el dólar y a presionar al peso chileno.",
+   "concept": "Tasa de política monetaria",
+   "source": "Reserva Federal, en inglés",
+   "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+  }
+ ],
+ "conceptos": [
+  {
+   "id": "inflacion",
+   "tema": "Inflación y tasas",
+   "term": "Inflación",
+   "ex": "Con inflación de 5% al año, lo que costaba $10.000 pasa a costar cerca de $10.500.",
+   "def": "Alza sostenida y general de los precios. Que suba un solo producto no es inflación."
+  },
+  {
+   "id": "ipc",
+   "tema": "Inflación y tasas",
+   "term": "IPC",
+   "ex": "Si subes al metro todos los días y no tienes auto, tu inflación personal no es igual a la del IPC.",
+   "def": "Índice de Precios al Consumidor. Mide cuánto cambia el costo de una canasta que representa lo que compran los hogares."
+  },
+  {
+   "id": "subyacente",
+   "tema": "Inflación y tasas",
+   "term": "Inflación subyacente",
+   "ex": "Si solo sube la bencina, la inflación total salta y la subyacente se mueve menos.",
+   "def": "Inflación calculada sin los precios que más saltan, como la energía y algunos alimentos. Muestra mejor la tendencia."
+  },
+  {
+   "id": "tpm",
+   "tema": "Inflación y tasas",
+   "term": "Tasa de política monetaria",
+   "ex": "Si sube, tienden a encarecerse los créditos de consumo y conviene más ahorrar.",
+   "def": "Tasa de interés que fija el Banco Central y que orienta las demás tasas del país, sobre todo las de corto plazo."
+  },
+  {
+   "id": "tasa-real",
+   "tema": "Inflación y tasas",
+   "term": "Tasa de interés real",
+   "ex": "Un depósito que paga 4% con inflación de 5% te hace perder poder de compra.",
+   "def": "Tasa de interés después de descontar la inflación. Dice cuánto ganas o pagas de verdad."
+  },
+  {
+   "id": "segunda-vuelta",
+   "tema": "Inflación y tasas",
+   "term": "Efectos de segunda vuelta",
+   "ex": "Sube el diésel, sube el flete, sube el pan, y después se piden sueldos más altos.",
+   "def": "Cuando un alza inicial se contagia a otros precios y a los sueldos, y la inflación sigue aunque la causa haya pasado."
+  },
+  {
+   "id": "estanflacion",
+   "tema": "Inflación y tasas",
+   "term": "Estanflación",
+   "ex": "Es difícil de resolver, porque subir la tasa baja la inflación pero enfría más la economía.",
+   "def": "Inflación alta junto con una economía estancada y desempleo alto."
+  },
+  {
+   "id": "deflacion",
+   "tema": "Inflación y tasas",
+   "term": "Deflación",
+   "ex": "Si crees que el refrigerador bajará el próximo mes, esperas. Si todos esperan, la tienda vende menos.",
+   "def": "Caída sostenida y general de los precios. Puede ser dañina, porque la gente posterga compras y las deudas pesan más."
+  },
+  {
+   "id": "gini",
+   "tema": "Desigualdad",
+   "term": "Coeficiente de Gini",
+   "ex": "Dos países con el mismo Gini pueden ser muy distintos: el número no dice dónde está la brecha.",
+   "def": "Número entre 0 y 1 que resume la desigualdad. En 0 todos tienen lo mismo y en 1 una sola persona lo tiene todo."
+  },
+  {
+   "id": "palma",
+   "tema": "Desigualdad",
+   "term": "Índice de Palma",
+   "ex": "Un valor de 2 significa que el 10% de arriba recibe el doble que el 40% de abajo.",
+   "def": "Divide lo que recibe el 10% de mayores ingresos por lo que recibe el 40% de menores ingresos."
+  },
+  {
+   "id": "ingreso-riqueza",
+   "tema": "Desigualdad",
+   "term": "Ingreso y riqueza",
+   "ex": "Una jubilada con casa propia y pensión baja tiene poco ingreso y algo de riqueza.",
+   "def": "El ingreso es lo que recibes en un período. La riqueza es lo que tienes acumulado, menos tus deudas."
+  },
+  {
+   "id": "movilidad",
+   "tema": "Desigualdad",
+   "term": "Movilidad social",
+   "ex": "Si casi todos los hijos terminan en el mismo lugar que sus padres, la movilidad es baja.",
+   "def": "Qué tanto puede cambiar la posición económica de una persona respecto de la de su familia."
+  },
+  {
+   "id": "progresivo",
+   "tema": "Desigualdad",
+   "term": "Impuesto progresivo",
+   "ex": "El impuesto a la renta de las personas en Chile sube por tramos.",
+   "def": "Impuesto que toma una proporción mayor del ingreso a medida que el ingreso sube."
+  },
+  {
+   "id": "pobreza-multi",
+   "tema": "Desigualdad",
+   "term": "Pobreza multidimensional",
+   "ex": "Una familia puede superar la línea de ingresos y vivir hacinada.",
+   "def": "Forma de medir la pobreza que mira más que el ingreso: educación, salud, trabajo, vivienda y entorno."
+  },
+  {
+   "id": "desempleo",
+   "tema": "Trabajo",
+   "term": "Tasa de desempleo",
+   "ex": "Si alguien se cansa de buscar, la tasa puede bajar sin que haya un empleo más.",
+   "def": "Porcentaje de la fuerza de trabajo que no tiene empleo y lo está buscando. Quien no busca no se cuenta."
+  },
+  {
+   "id": "participacion",
+   "tema": "Trabajo",
+   "term": "Tasa de participación",
+   "ex": "Sin sala cuna, muchas mujeres no pueden buscar empleo y quedan fuera de la participación.",
+   "def": "Porcentaje de las personas en edad de trabajar que trabajan o buscan trabajo."
+  },
+  {
+   "id": "salario-real",
+   "tema": "Trabajo",
+   "term": "Salario real",
+   "ex": "Si tu sueldo sube 4% y los precios 5%, tu salario real bajó.",
+   "def": "Sueldo medido por lo que alcanza a comprar, es decir, descontada la inflación."
+  },
+  {
+   "id": "brecha",
+   "tema": "Trabajo",
+   "term": "Brecha salarial",
+   "ex": "Parte se explica por horas u oficio. Que se explique no significa que sea justa.",
+   "def": "Diferencia entre lo que ganan dos grupos, por ejemplo hombres y mujeres."
+  },
+  {
+   "id": "pib",
+   "tema": "Crecimiento",
+   "term": "PIB",
+   "ex": "Cuidar a un familiar en casa no se cuenta en el PIB. Pagarle a alguien por hacerlo, sí.",
+   "def": "Producto Interno Bruto. Valor de todos los bienes y servicios finales que produce un país en un período."
+  },
+  {
+   "id": "percapita",
+   "tema": "Crecimiento",
+   "term": "PIB per cápita",
+   "ex": "Si entra un millonario a la micro, el ingreso promedio se dispara y nadie más es más rico.",
+   "def": "PIB dividido por el número de habitantes. Es un promedio, así que no dice cómo se reparte."
+  },
+  {
+   "id": "imacec",
+   "tema": "Crecimiento",
+   "term": "Imacec",
+   "ex": "Una huelga minera puede hundir el Imacec de un mes sin que cambie el resto de la economía.",
+   "def": "Indicador mensual de actividad que publica el Banco Central. Anticipa cómo viene el PIB."
+  },
+  {
+   "id": "productividad",
+   "tema": "Crecimiento",
+   "term": "Productividad",
+   "ex": "Con una mejor máquina, la misma panadera hace más pan en la misma jornada.",
+   "def": "Cuánto se produce con cada hora de trabajo o con los recursos disponibles."
+  },
+  {
+   "id": "recesion",
+   "tema": "Crecimiento",
+   "term": "Recesión",
+   "ex": "Se nota en menos ventas, menos contrataciones y más despidos.",
+   "def": "Caída importante y extendida de la actividad. Muchos usan la regla de dos trimestres seguidos de caída, que es solo una aproximación."
+  },
+  {
+   "id": "multiplicador",
+   "tema": "Crecimiento",
+   "term": "Multiplicador",
+   "ex": "Pagar una obra da sueldos, y esos sueldos se gastan en el almacén del barrio.",
+   "def": "Cuánto cambia la producción total cuando el Estado gasta un peso más. Depende de la situación de la economía."
+  },
+  {
+   "id": "deficit",
+   "tema": "Estado",
+   "term": "Déficit fiscal",
+   "ex": "El déficit es de un año. La deuda es la suma de lo que se fue debiendo.",
+   "def": "Lo que falta cuando el Estado gasta más de lo que recibe en un año."
+  },
+  {
+   "id": "balance",
+   "tema": "Estado",
+   "term": "Balance estructural",
+   "ex": "Es como planificar tus gastos con tu sueldo normal y no con el del mes del bono.",
+   "def": "Forma de mirar las cuentas del Estado descontando los efectos pasajeros, como un cobre muy caro."
+  },
+  {
+   "id": "subsidio",
+   "tema": "Estado",
+   "term": "Subsidio",
+   "ex": "La pregunta clave es quién se queda con el beneficio: quien compra o quien vende.",
+   "def": "Aporte del Estado para abaratar algo o para apoyar a una persona o empresa."
+  },
+  {
+   "id": "bien-publico",
+   "tema": "Estado",
+   "term": "Bien público",
+   "ex": "El alumbrado de la calle le sirve también a quien no lo pagó.",
+   "def": "Algo que muchos pueden usar a la vez y de lo que es difícil excluir a alguien."
+  },
+  {
+   "id": "tipo-cambio",
+   "tema": "Comercio y dólar",
+   "term": "Tipo de cambio",
+   "ex": "Si pasa de $900 a $1.000, el peso se depreció: necesitas más pesos para el mismo dólar.",
+   "def": "Precio de una moneda en términos de otra. En Chile suele decirse cuántos pesos cuesta un dólar."
+  },
+  {
+   "id": "ventaja",
+   "tema": "Comercio y dólar",
+   "term": "Ventaja comparativa",
+   "ex": "Una abogada que escribe más rápido que su asistente igual gana si delega los escritos.",
+   "def": "Conviene especializarse en lo que se produce con menor costo de oportunidad, aunque otro lo haga todo mejor."
+  },
+  {
+   "id": "arancel",
+   "tema": "Comercio y dólar",
+   "term": "Arancel",
+   "ex": "Un arancel al acero ayuda a la siderúrgica y perjudica a quien fabrica refrigeradores.",
+   "def": "Impuesto a los productos importados. Protege a algunos productores y encarece lo que pagan los compradores."
+  },
+  {
+   "id": "terminos",
+   "tema": "Comercio y dólar",
+   "term": "Términos de intercambio",
+   "ex": "Para Chile mejoran si sube el cobre y empeoran si sube el petróleo.",
+   "def": "Relación entre los precios de lo que un país exporta y los de lo que importa."
+  },
+  {
+   "id": "disyuntiva",
+   "tema": "Decisiones",
+   "term": "Disyuntiva",
+   "ex": "Más plata para pensiones hoy puede significar menos para salas cuna.",
+   "def": "Situación en que avanzar en un objetivo obliga a ceder en otro. En inglés se dice trade-off."
+  },
+  {
+   "id": "incentivo",
+   "tema": "Decisiones",
+   "term": "Incentivo",
+   "ex": "Si un bono se pierde completo al formalizarse, algunas personas preferirán seguir informales.",
+   "def": "Algo que hace más o menos conveniente una conducta."
+  },
+  {
+   "id": "costo-hundido",
+   "tema": "Decisiones",
+   "term": "Costo hundido",
+   "ex": "Quedarte en una película mala porque ya pagaste la entrada.",
+   "def": "Lo que ya gastaste y no puedes recuperar. No debería pesar en lo que decides ahora."
+  },
+  {
+   "id": "correlacion",
+   "tema": "Decisiones",
+   "term": "Correlación y causalidad",
+   "ex": "Hay más ahogados cuando se vende más helado. La causa común es el calor.",
+   "def": "Que dos cosas se muevan juntas no prueba que una cause la otra."
+  }
+ ],
+ "mitos": [
+  {
+   "q": "Si la inflación baja de 5% a 3%, los precios bajan.",
+   "answer": false,
+   "explain": "Siguen subiendo, solo que más lento. Para que bajen en general tendría que haber deflación."
+  },
+  {
+   "q": "La UF es una moneda.",
+   "answer": false,
+   "explain": "Es una unidad que se reajusta con la inflación. Sirve para expresar precios, como el de una casa, pero se paga en pesos.",
+   "source": "CMF Educa",
+   "url": "https://www.cmfeduca.cl/educa/621/w3-article-27474.html"
+  },
+  {
+   "q": "Un país puede crecer y aun así tener más pobreza.",
+   "answer": true,
+   "explain": "El PIB es un total. Si lo nuevo llega a pocos y los demás pierden ingresos, suben las dos cosas a la vez."
+  },
+  {
+   "q": "El desempleo puede bajar sin que se cree ningún empleo.",
+   "answer": true,
+   "explain": "Basta con que algunas personas dejen de buscar. Al no buscar, salen de la fuerza de trabajo y ya no se cuentan como desempleadas."
+  },
+  {
+   "q": "Subir la tasa de interés baja el precio del petróleo que Chile importa.",
+   "answer": false,
+   "explain": "Ese precio se fija en el mundo. La tasa enfría la demanda dentro del país y busca que el alza no se contagie a otros precios."
+  },
+  {
+   "q": "Déficit fiscal y deuda pública son lo mismo.",
+   "answer": false,
+   "explain": "El déficit es lo que faltó este año. La deuda es lo acumulado. Se puede tener un déficit pequeño y una deuda enorme, o al revés."
+  },
+  {
+   "q": "A quien debe a tasa fija en pesos, una inflación inesperada lo puede ayudar.",
+   "answer": true,
+   "explain": "Paga las mismas cuotas con pesos que valen menos. Pierde quien prestó. No funciona así con una deuda en UF, que sube con los precios."
+  },
+  {
+   "q": "Si un país produce todo mejor que otro, no le conviene comerciar.",
+   "answer": false,
+   "explain": "Lo que importa es el costo de oportunidad. A los dos les puede convenir que cada uno se dedique a lo que hace relativamente mejor. Eso no garantiza que dentro del país ganen todos."
+  },
+  {
+   "q": "El PIB per cápita dice cuánto gana una persona típica.",
+   "answer": false,
+   "explain": "Es un promedio y lo empujan hacia arriba los ingresos muy altos. Para una persona típica sirve más la mediana."
+  },
+  {
+   "q": "Un impuesto igual para todos puede ser regresivo.",
+   "answer": true,
+   "explain": "El IVA cobra la misma tasa, pero quien gana poco gasta casi todo su ingreso. Por eso puede pagar una proporción mayor de lo que gana."
+  },
+  {
+   "q": "Un impuesto a las empresas lo pagan solo sus dueños.",
+   "answer": false,
+   "explain": "Una parte puede traspasarse a los precios o a los sueldos. Cuánto le toca a cada uno es la incidencia, y los economistas todavía la discuten."
+  },
+  {
+   "q": "Un dólar caro es malo para todos los chilenos.",
+   "answer": false,
+   "explain": "Encarece lo importado, pero quien exporta recibe más pesos por cada dólar. Casi siempre hay quien gana y quien pierde."
+  },
+  {
+   "q": "Subir el sueldo mínimo siempre destruye empleo.",
+   "answer": false,
+   "explain": "El efecto depende de cuánto sube y de cómo es ese mercado laboral. Hay estudios que no encuentran una pérdida importante, y otros que sí. La palabra tramposa es siempre."
+  },
+  {
+   "q": "Imprimir más dinero vuelve más rico a un país.",
+   "answer": false,
+   "explain": "La riqueza está en lo que se produce. Si hay más billetes y los mismos bienes, tarde o temprano suben los precios."
+  },
+  {
+   "q": "Los economistas ganaron un premio Nobel por estudiar por qué unos países son ricos y otros pobres.",
+   "answer": true,
+   "explain": "En 2024 lo recibieron Daron Acemoglu, Simon Johnson y James Robinson, por su trabajo sobre cómo nacen las instituciones y cómo influyen en la prosperidad.",
+   "source": "Premio Nobel, en inglés",
+   "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/summary/"
   }
  ]
 }
