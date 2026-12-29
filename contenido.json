@@ -79,6 +79,40 @@
     "url": "https://podcasts.apple.com/us/podcast/the-indicator-from-planet-money/id1320118593",
     "q": "Si un producto trae menos cantidad al mismo precio, ¿subió su precio? ¿Cómo debería registrarlo el IPC?"
    }
+  },
+  {
+   "date": "2026-12-30",
+   "news": {
+    "title": "El Banco Central espera que 2026 cierre con una caída",
+    "what": "En su informe de diciembre, el Banco Central proyecta que la economía caerá 0,5% en 2026. La minería explica gran parte, con una baja cercana a 7,5%. Sin contarla, el resto crecería 0,5%. Para 2027 espera un crecimiento de entre 1,75% y 2,75%.",
+    "q": "Si casi toda la caída viene de la minería, ¿la sienten igual todos los hogares? Explica por qué.",
+    "concept": "Composición del crecimiento",
+    "def": "El PIB suma sectores muy distintos. El mismo número puede venir de una caída pareja o de un solo sector que se desploma. Para saber a quién golpea hay que mirar qué sector cae y cuánta gente trabaja en él.",
+    "who": "La minería emplea directamente a poca gente en relación con lo que produce. Pero su caída también llega al Fisco, que recauda menos, y a las regiones y proveedores que dependen de ella. Quien busca trabajo en otros sectores enfrenta otro problema: ahí el crecimiento es apenas de 0,5%.",
+    "obj": "Culpar solo a la minería puede ser cómodo. El mismo informe describe consumo débil, menos inversión y un mercado laboral frágil, y advierte que esa debilidad podría durar más de lo previsto.",
+    "source": "Banco Central, Informe de Política Monetaria de diciembre de 2026",
+    "url": "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026",
+    "date": "Publicada el 16 de diciembre de 2026"
+   },
+   "card": {
+    "type": "error",
+    "q": "\"El año pasado subió el sueldo mínimo y este año subió el desempleo. Por lo tanto, el sueldo mínimo causó el desempleo.\"",
+    "explain": "Que algo ocurra después no prueba que sea la causa. En el mismo período pudieron cambiar otras cosas, como el precio de los combustibles o la inversión. Habría que comparar con lo que habría pasado sin el alza, por ejemplo mirando grupos parecidos a los que les afectó menos. La conclusión podría ser cierta, pero este argumento no la demuestra."
+   },
+   "word": {
+    "term": "Resiliente",
+    "def": "Se dice de una economía, un sector o un hogar que resiste un golpe y se recupera sin quedar muy dañado.",
+    "ex": "Ejemplo: \"El consumo se mostró resiliente a pesar del alza de los combustibles\".",
+    "sin": "Resistente, que se recupera",
+    "uso": "Úsala cuando hubo un golpe y una recuperación. Si nada se puso a prueba, di estable."
+   },
+   "pod": {
+    "title": "The economic challenges facing men without college degrees",
+    "show": "The Indicator, en inglés",
+    "len": "24 minutos",
+    "url": "https://www.npr.org/2025/12/27/nx-s1-5651916/the-economic-challenges-facing-men-without-college-degrees",
+    "q": "¿Qué grupo en Chile podría estar quedando atrás aunque el sueldo promedio suba? ¿Qué dato buscarías para comprobarlo?"
+   }
   }
  ],
  "recs": [
@@ -536,6 +570,17 @@
    "url": "https://duplos.cl/actualidad/desempleo-region-metropolitana-chile-sectores-mujeres-ine-proximo-informe-diciembre-2026/298170/2026/12/27/"
   },
   {
+   "id": "2026-12-26-debate",
+   "zone": "chile",
+   "date": "2026-12-26",
+   "title": "¿Por qué cayó la economía? Los economistas discuten",
+   "what": "Los expresidentes del Banco Central José De Gregorio y Rodrigo Vergara, y otros economistas, apuntan a la minería, pero también al alza de los combustibles de marzo y a la caída de la confianza. El ministro de Hacienda, Jorge Quiroz, responde que mantener las reglas antiguas del MEPCO habría costado unos US$ 3.000 millones más.",
+   "why": "Hay críticas de economistas de sectores políticos distintos. Una buena pregunta para ambos lados es qué habría pasado si se hubiera tomado la otra decisión.",
+   "concept": "Contrafactual",
+   "source": "El Diario Santiago",
+   "url": "https://eldiariosantiago.cl/2026/12/26/recesion-chile-gestion-jorge-quiroz/"
+  },
+  {
    "id": "2026-12-01-imacec",
    "zone": "chile",
    "date": "2026-12-01",
@@ -545,6 +590,17 @@
    "concept": "Imacec",
    "source": "Banco Central de Chile",
    "url": "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/imacec-octubre-2026"
+  },
+  {
+   "id": "2026-12-28-dolar-mundo",
+   "zone": "mundo",
+   "date": "2026-12-28",
+   "title": "El dólar va camino a su mejor año desde 2022",
+   "what": "Está cerca de su nivel más alto en 21 meses frente a las principales monedas. Los ataques de Estados Unidos a Cuba llevaron a muchos inversionistas a buscar refugio en él. Además, el mercado da 83% de probabilidad a otra alza de la tasa de la Reserva Federal en enero.",
+   "why": "Un dólar fuerte en el mundo encarece las importaciones de casi todos los demás países y hace más pesadas las deudas que tienen en dólares.",
+   "concept": "Activo refugio",
+   "source": "WKZO, con información de Reuters, en inglés",
+   "url": "https://wkzo.com/2026/12/28/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/"
   },
   {
    "id": "2026-12-18-boj",
