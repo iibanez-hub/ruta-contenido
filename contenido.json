@@ -113,6 +113,47 @@
     "url": "https://www.npr.org/2025/12/27/nx-s1-5651916/the-economic-challenges-facing-men-without-college-degrees",
     "q": "¿Qué grupo en Chile podría estar quedando atrás aunque el sueldo promedio suba? ¿Qué dato buscarías para comprobarlo?"
    }
+  },
+  {
+   "date": "2026-12-31",
+   "news": {
+    "title": "¿Quién gana si baja el impuesto a las empresas?",
+    "what": "Una ley publicada en octubre rebaja de a poco ese impuesto, de 27% a 23%. En marzo, un informe de Hacienda del gobierno anterior estimó que 79,1% de lo que se deja de recaudar beneficia al 1% de mayores ingresos. Cada punto de rebaja cuesta 0,13% del PIB.",
+    "q": "¿Qué tendría que pasar para que la rebaja también beneficie a quien vive de su sueldo? Nombra un dato que revisarías en tres años más.",
+    "concept": "Efecto directo y efecto indirecto",
+    "def": "El efecto directo es quién recibe el dinero apenas cambia la ley. El indirecto aparece después, si las empresas invierten más, contratan o suben sueldos. El primero se calcula con los datos de impuestos. El segundo es mucho más incierto.",
+    "who": "Al principio ganan sobre todo los dueños de empresas, porque las ganancias del capital están muy concentradas. Si aumenta la inversión, después podrían ganar también quienes trabajan. Si no aumenta, el Fisco tendrá menos recursos para gasto social o más deuda.",
+    "obj": "La estimación mide quién recibe la rebaja, no cuánto podría crecer la economía por ella. Sus defensores dicen que una tasa menor atrae inversión. El mismo informe responde que en Estados Unidos ese efecto compensó apenas 2% del costo.",
+    "source": "BioBioChile, con el informe de estadísticas tributarias de Hacienda",
+    "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/03/10/informe-de-hacienda-dice-que-recorte-del-impuesto-corporativo-beneficia-mas-al-1-de-mayores-ingresos.shtml",
+    "date": "Publicada el 10 de marzo de 2026"
+   },
+   "card": {
+    "type": "mc",
+    "q": "Un país sube mucho el impuesto a un producto que la gente compra casi igual aunque suba de precio, como la insulina. ¿Quién termina pagando la mayor parte?",
+    "options": [
+     "Las empresas que lo venden",
+     "Quienes lo compran",
+     "El Estado",
+     "Se reparte siempre por mitades"
+    ],
+    "answer": 1,
+    "explain": "Paga más quien menos puede reaccionar. Si los compradores necesitan el producto y no tienen reemplazo, la empresa puede subir el precio sin perder muchas ventas. Por eso no basta con mirar a quién le cobra la ley."
+   },
+   "word": {
+    "term": "Paliativo",
+    "def": "Se dice de una medida que alivia un problema por un tiempo, pero no resuelve su causa.",
+    "ex": "Ejemplo: \"El bono es un paliativo: ayuda a llegar a fin de mes, pero no crea empleo\".",
+    "sin": "Alivio temporal",
+    "uso": "Sirve para criticar con precisión. No significa inútil: a veces el alivio es justo lo que se necesita."
+   },
+   "pod": {
+    "title": "Cooperatives in the 21st century",
+    "show": "VoxTalks Economics, en inglés",
+    "len": "27 minutos",
+    "url": "https://podcasts.apple.com/us/podcast/cooperatives-in-the-21st-century/id1413723815?i=1000798883923",
+    "q": "Si los trabajadores fueran dueños de la empresa, ¿bajaría la desigualdad? Da la mejor objeción que escuches."
+   }
   }
  ],
  "recs": [
@@ -537,6 +578,17 @@
  ],
  "actualidad": [
   {
+   "id": "2026-12-30-plan-empleo",
+   "zone": "chile",
+   "date": "2026-12-30",
+   "title": "El plan de empleo ya está en manos del Presidente",
+   "what": "El ministro del Trabajo, Diego Schalper, le entregó un proyecto de ley de hasta $550 mil millones. Incluye subsidios para contratar a jóvenes, mujeres y mayores de 50 años. Los detalles se conocerían la primera semana de enero.",
+   "why": "Un subsidio a la contratación funciona si crea puestos nuevos. Si paga por contratos que se harían igual, el dinero se gasta y el empleo casi no cambia.",
+   "concept": "Subsidio",
+   "source": "El Mostrador",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/12/30/schalper-pone-su-plan-de-empleo-en-manos-de-kast-y-rincon-mueve-sus-redes-en-el-congreso"
+  },
+  {
    "id": "2026-12-28-dolar",
    "zone": "chile",
    "date": "2026-12-28",
@@ -581,15 +633,15 @@
    "url": "https://eldiariosantiago.cl/2026/12/26/recesion-chile-gestion-jorge-quiroz/"
   },
   {
-   "id": "2026-12-01-imacec",
-   "zone": "chile",
-   "date": "2026-12-01",
-   "title": "La actividad cayó 1,7% en octubre",
-   "what": "El Imacec, que resume cada mes cuánto produce el país, bajó 1,7% frente a octubre de 2025. La minería cayó 7,2%. Poco después, el ministro de Economía reconoció que 2026 podría cerrar sin crecimiento.",
-   "why": "Actividad débil con inflación alta es la combinación más incómoda para un banco central: lo que ayuda a una cosa empeora la otra.",
-   "concept": "Imacec",
-   "source": "Banco Central de Chile",
-   "url": "https://www.bcentral.cl/contenido/-/detalle/prensa/nota-de-prensa/imacec-octubre-2026"
+   "id": "2026-12-29-brasil",
+   "zone": "mundo",
+   "date": "2026-12-29",
+   "title": "Brasil llega a un desempleo de 5%, el más bajo registrado",
+   "what": "La tasa fue de 5% entre septiembre y noviembre, contra 5,2% un año antes. Hay 103,8 millones de personas con empleo. Esto ocurre con una tasa de interés de 13,75%, muy alta para la región.",
+   "why": "En Chile el desempleo es el doble con una tasa de interés mucho menor. Un solo indicador no explica el empleo: también cuentan la actividad, el gasto público y cómo se mide.",
+   "concept": "Tasa de desempleo",
+   "source": "The Rio Times, en inglés",
+   "url": "https://www.riotimesonline.com/brazil-unemployment-rate-november-2026/"
   },
   {
    "id": "2026-12-28-dolar-mundo",
@@ -634,17 +686,6 @@
    "concept": "Disyuntiva",
    "source": "Banco de Inglaterra, en inglés",
    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?t=1217"
-  },
-  {
-   "id": "2026-12-09-fed",
-   "zone": "mundo",
-   "date": "2026-12-09",
-   "title": "Estados Unidos sube la tasa, por unanimidad",
-   "what": "La Reserva Federal la llevó a un rango de 4% a 4,25%, con doce votos a favor y ninguno en contra. Dijo que la economía crece con fuerza y que la inflación sigue sobre su meta de 2%. La minuta de esa reunión sale este miércoles.",
-   "why": "Cuando la tasa sube allá, invertir en dólares se vuelve más atractivo. Eso tiende a fortalecer el dólar y a presionar al peso chileno.",
-   "concept": "Tasa de política monetaria",
-   "source": "Reserva Federal, en inglés",
-   "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
   }
  ],
  "conceptos": [
