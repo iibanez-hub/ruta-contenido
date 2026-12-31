@@ -117,16 +117,16 @@
   {
    "date": "2026-12-31",
    "news": {
-    "title": "¿Quién gana si baja el impuesto a las empresas?",
-    "what": "Una ley publicada en octubre rebaja de a poco ese impuesto, de 27% a 23%. En marzo, un informe de Hacienda del gobierno anterior estimó que 79,1% de lo que se deja de recaudar beneficia al 1% de mayores ingresos. Cada punto de rebaja cuesta 0,13% del PIB.",
-    "q": "¿Qué tendría que pasar para que la rebaja también beneficie a quien vive de su sueldo? Nombra un dato que revisarías en tres años más.",
-    "concept": "Efecto directo y efecto indirecto",
-    "def": "El efecto directo es quién recibe el dinero apenas cambia la ley. El indirecto aparece después, si las empresas invierten más, contratan o suben sueldos. El primero se calcula con los datos de impuestos. El segundo es mucho más incierto.",
-    "who": "Al principio ganan sobre todo los dueños de empresas, porque las ganancias del capital están muy concentradas. Si aumenta la inversión, después podrían ganar también quienes trabajan. Si no aumenta, el Fisco tendrá menos recursos para gasto social o más deuda.",
-    "obj": "La estimación mide quién recibe la rebaja, no cuánto podría crecer la economía por ella. Sus defensores dicen que una tasa menor atrae inversión. El mismo informe responde que en Estados Unidos ese efecto compensó apenas 2% del costo.",
-    "source": "BioBioChile, con el informe de estadísticas tributarias de Hacienda",
-    "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/03/10/informe-de-hacienda-dice-que-recorte-del-impuesto-corporativo-beneficia-mas-al-1-de-mayores-ingresos.shtml",
-    "date": "Publicada el 10 de marzo de 2026"
+    "title": "El desempleo bajó a 9,7%, pero hay más de un millón sin trabajo",
+    "what": "El INE informó ayer que la tasa bajó de 10% a 9,7% entre septiembre y noviembre. Un año antes era de 8,4%. En doce meses hay 16,6% más personas desocupadas, mientras el número de ocupados subió apenas 0,3%.",
+    "q": "El Gobierno puede decir que el desempleo bajó y la oposición, que subió. ¿Quién tiene razón? Explica qué comparación usarías tú.",
+    "concept": "Estacionalidad",
+    "def": "Hay meses en que siempre se contrata más, por ejemplo por las cosechas o la Navidad. Por eso una baja frente al trimestre anterior puede ser solo la época del año. Se corrige comparando con el mismo período del año pasado o usando la tasa desestacionalizada, que bajó apenas 0,1 puntos, hasta 9,8%.",
+    "who": "A las mujeres les va peor: su tasa es de 10,2%, contra 9,2% en los hombres. También hay más mujeres que salieron a buscar trabajo: su fuerza laboral creció 2,9%. Parte del aumento de su desempleo viene de ahí, y no solo de despidos.",
+    "obj": "Un trimestre mejor no prueba un cambio de tendencia. Pero tampoco conviene ignorarlo: es una pausa después de meses de alzas. Lo razonable es esperar los próximos datos antes de celebrar.",
+    "source": "Diario Financiero, con datos del INE",
+    "url": "https://www.df.cl/economia-y-politica/macro/mercado-laboral-sigue-bajo-presion-tasa-de-desempleo-llega-a-9-7-y-las",
+    "date": "Publicada el 30 de diciembre de 2026"
    },
    "card": {
     "type": "mc",
@@ -153,6 +153,45 @@
     "len": "27 minutos",
     "url": "https://podcasts.apple.com/us/podcast/cooperatives-in-the-21st-century/id1413723815?i=1000798883923",
     "q": "Si los trabajadores fueran dueños de la empresa, ¿bajaría la desigualdad? Da la mejor objeción que escuches."
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "news": {
+    "title": "¿Quién gana si baja el impuesto a las empresas?",
+    "what": "Una ley publicada en octubre rebaja de a poco ese impuesto, de 27% a 23%. En marzo, un informe de Hacienda del gobierno anterior estimó que 79,1% de lo que se deja de recaudar beneficia al 1% de mayores ingresos. Cada punto de rebaja cuesta 0,13% del PIB.",
+    "q": "¿Qué tendría que pasar para que la rebaja también beneficie a quien vive de su sueldo? Nombra un dato que revisarías en tres años más.",
+    "concept": "Efecto directo y efecto indirecto",
+    "def": "El efecto directo es quién recibe el dinero apenas cambia la ley. El indirecto aparece después, si las empresas invierten más, contratan o suben sueldos. El primero se calcula con los datos de impuestos. El segundo es mucho más incierto.",
+    "who": "Al principio ganan sobre todo los dueños de empresas, porque las ganancias del capital están muy concentradas. Si aumenta la inversión, después podrían ganar también quienes trabajan. Si no aumenta, el Fisco tendrá menos recursos para gasto social o más deuda.",
+    "obj": "La estimación mide quién recibe la rebaja, no cuánto podría crecer la economía por ella. Sus defensores dicen que una tasa menor atrae inversión. El mismo informe responde que en Estados Unidos ese efecto compensó apenas 2% del costo.",
+    "source": "BioBioChile, con el informe de estadísticas tributarias de Hacienda",
+    "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/03/10/informe-de-hacienda-dice-que-recorte-del-impuesto-corporativo-beneficia-mas-al-1-de-mayores-ingresos.shtml",
+    "date": "Publicada el 10 de marzo de 2026"
+   },
+   "card": {
+    "type": "dato",
+    "q": "Entre septiembre y noviembre de 2026, ¿qué porcentaje de las mujeres que trabajaban en Chile tenía un empleo informal?",
+    "unit": "%",
+    "answer": 24.4,
+    "tol": 3,
+    "explain": "Entre los hombres fue 21,2%, y el total, 22,6%. Un empleo informal suele quedar sin cotizaciones ni seguro de cesantía. Ojo: el INE cambió la forma de medirlo, así que no se puede comparar directamente con las cifras publicadas antes, que eran más altas.",
+    "source": "Diario Financiero, con datos del INE",
+    "url": "https://www.df.cl/economia-y-politica/macro/mercado-laboral-sigue-bajo-presion-tasa-de-desempleo-llega-a-9-7-y-las"
+   },
+   "word": {
+    "term": "Paulatino",
+    "def": "Se dice de un cambio que ocurre de a poco, por pasos, y no de una sola vez.",
+    "ex": "Ejemplo: \"El alza paulatina de la tasa dio tiempo a las familias para ordenar sus deudas\".",
+    "sin": "Gradual, progresivo",
+    "uso": "Si hablas de impuestos, prefiérela a progresivo, porque un impuesto progresivo es el que cobra más a quien gana más."
+   },
+   "pod": {
+    "title": "Should We Raise The Minimum Wage?",
+    "show": "The Indicator, en inglés",
+    "len": "episodio corto de 2021",
+    "url": "https://www.npr.org/2021/01/29/962124776/should-we-raise-the-minimum-wage",
+    "q": "Hoy sube el sueldo mínimo en Chile. ¿Qué argumento del episodio sirve aquí y cuál no? Explica la diferencia."
    }
   }
  ],
@@ -589,6 +628,17 @@
    "url": "https://www.elmostrador.cl/noticias/pais/2026/12/30/schalper-pone-su-plan-de-empleo-en-manos-de-kast-y-rincon-mueve-sus-redes-en-el-congreso"
   },
   {
+   "id": "2026-12-30-bronces",
+   "zone": "chile",
+   "date": "2026-12-30",
+   "title": "US$ 100 millones por la contaminación del río Mapocho",
+   "what": "Anglo American creó un fondo inicial para agricultores y otros afectados por las descargas de su mina Los Bronces, detenida al menos hasta el 15 de enero. Unas 32.000 hectáreas quedaron sin agua del río para regar. Todavía no se explica cómo se calcularán los pagos.",
+   "why": "La contaminación la sufre gente que no participa del negocio. Si la empresa no paga ese costo, produce como si no existiera.",
+   "concept": "Externalidad",
+   "source": "Minería & Desarrollo",
+   "url": "https://www.mineriaydesarrollo.com/noticias/2026/12/30/28866-anglo-american-busca-contener-el-desastre-ambiental-de-los-bronces-en-chile-con-us100-millones"
+  },
+  {
    "id": "2026-12-28-dolar",
    "zone": "chile",
    "date": "2026-12-28",
@@ -622,15 +672,15 @@
    "url": "https://duplos.cl/actualidad/desempleo-region-metropolitana-chile-sectores-mujeres-ine-proximo-informe-diciembre-2026/298170/2026/12/27/"
   },
   {
-   "id": "2026-12-26-debate",
-   "zone": "chile",
-   "date": "2026-12-26",
-   "title": "¿Por qué cayó la economía? Los economistas discuten",
-   "what": "Los expresidentes del Banco Central José De Gregorio y Rodrigo Vergara, y otros economistas, apuntan a la minería, pero también al alza de los combustibles de marzo y a la caída de la confianza. El ministro de Hacienda, Jorge Quiroz, responde que mantener las reglas antiguas del MEPCO habría costado unos US$ 3.000 millones más.",
-   "why": "Hay críticas de economistas de sectores políticos distintos. Una buena pregunta para ambos lados es qué habría pasado si se hubiera tomado la otra decisión.",
-   "concept": "Contrafactual",
-   "source": "El Diario Santiago",
-   "url": "https://eldiariosantiago.cl/2026/12/26/recesion-chile-gestion-jorge-quiroz/"
+   "id": "2026-12-30-fed-minuta",
+   "zone": "mundo",
+   "date": "2026-12-30",
+   "title": "La Reserva Federal prepara más alzas para 2027",
+   "what": "La minuta de su reunión de diciembre muestra que casi todos sus integrantes ven necesario seguir subiendo la tasa. La mayoría cree que la baja de la inflación se estancó. Un par estaría dispuesto a subir más de 0,25 puntos de una vez.",
+   "why": "Si la tasa sube en Estados Unidos, el dólar tiende a fortalecerse y al Banco Central de Chile le cuesta más bajar la suya.",
+   "concept": "Tasa de política monetaria",
+   "source": "WHBL, con información de Reuters, en inglés",
+   "url": "https://whbl.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/"
   },
   {
    "id": "2026-12-29-brasil",
@@ -675,17 +725,6 @@
    "concept": "Efectos de segunda vuelta",
    "source": "Banco Central Europeo, en inglés",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
-  },
-  {
-   "id": "2026-12-17-boe",
-   "zone": "mundo",
-   "date": "2026-12-17",
-   "title": "Inglaterra no movió su tasa, por un solo voto",
-   "what": "El Banco de Inglaterra la dejó en 4% con cinco votos contra cuatro. La minoría quería subirla a 4,25%, porque la inflación era de 3,6% en noviembre y temía tener que subir más después.",
-   "why": "Con los mismos datos, nueve personas expertas se dividieron casi por la mitad. En economía, muchas decisiones dependen de qué riesgo te preocupa más.",
-   "concept": "Disyuntiva",
-   "source": "Banco de Inglaterra, en inglés",
-   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?t=1217"
   }
  ],
  "conceptos": [
