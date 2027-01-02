@@ -234,6 +234,47 @@
     "url": "https://ifs.org.uk/articles/how-fix-wealth-taxes",
     "q": "¿Por qué quien vive de inversiones puede pagar menos impuesto que quien vive de un sueldo? ¿Lo cambiarías?"
    }
+  },
+  {
+   "date": "2027-01-03",
+   "news": {
+    "title": "Por cada hora, las mujeres ganan 61% de lo que ganan los hombres",
+    "what": "Es un promedio mundial del Informe sobre la Desigualdad Global 2026, que dirigen investigadores como Thomas Piketty. Si se cuentan también las horas de trabajo sin pago, como cocinar y cuidar, la cifra baja a 32%. En todas las regiones las mujeres trabajan más horas en total.",
+    "q": "¿Debería el PIB incluir el trabajo de cuidar en la casa? Da una razón a favor y una dificultad para hacerlo.",
+    "concept": "Trabajo no remunerado",
+    "def": "Es el trabajo que produce algo útil pero no recibe pago, como cuidar niños, cocinar o acompañar a una persona mayor. Si lo hace alguien contratado, se cuenta en el PIB. Si lo hace alguien de la familia, no.",
+    "who": "Lo que no se mide suele quedar fuera de las decisiones. Una sala cuna parece solo un gasto si se ignoran las horas que libera. Ganan con esa omisión quienes reciben los cuidados sin pagarlos, incluido el resto de la economía.",
+    "obj": "Ponerle precio a una hora de cuidado es difícil: el resultado cambia mucho si se usa el sueldo de una cuidadora o lo que esa persona ganaría en su profesión. Además, un promedio mundial esconde diferencias enormes entre países.",
+    "source": "World Inequality Database, en inglés",
+    "url": "https://wid.world/news-article/world-inequality-report-2026-inequality-persist-at-a-very-extreme-level/",
+    "date": "Publicada el 10 de diciembre de 2025"
+   },
+   "card": {
+    "type": "mc",
+    "q": "El Gobierno regala entradas al teatro, pero hay que hacer una fila de tres horas. ¿Cuál es el verdadero costo para quien va?",
+    "options": [
+     "Cero, porque la entrada es gratis",
+     "Lo que habría hecho con esas tres horas",
+     "El precio normal de la entrada",
+     "Solo el pasaje de la micro"
+    ],
+    "answer": 1,
+    "explain": "Es el costo de oportunidad: lo mejor a lo que renuncias. Por eso una fila no trata a todos por igual. Quien trabaja por hora pierde sueldo, y quien tiene tiempo libre pierde poco. Repartir por fila también deja gente afuera."
+   },
+   "word": {
+    "term": "Brecha",
+    "def": "Distancia entre dos grupos o entre dos cifras, por ejemplo entre lo que ganan hombres y mujeres.",
+    "ex": "Ejemplo: \"La brecha salarial se achicó, pero no desapareció\".",
+    "sin": "Diferencia, distancia",
+    "uso": "Una brecha se abre, se amplía, se reduce o se cierra. Di siempre entre quiénes y en qué se mide."
+   },
+   "pod": {
+    "title": "The Great Global Wealth Transfer: Thomas Piketty on Inequality",
+    "show": "EQUALS, en inglés",
+    "len": "episodio de diciembre de 2025",
+    "url": "https://shows.acast.com/equals/episodes/the-global-wealth-transfer-thomas-piketty-on-inequality",
+    "q": "Piketty defiende una postura. ¿Cuál es la mejor objeción que le harías?"
+   }
   }
  ],
  "recs": [
@@ -658,6 +699,17 @@
  ],
  "actualidad": [
   {
+   "id": "2027-01-02-arancel-costo",
+   "zone": "chile",
+   "date": "2027-01-02",
+   "title": "El arancel al cobre podría costar dos décimas del PIB",
+   "what": "Lo calcula en una columna Manuel Viera, presidente de la Cámara Minera de Chile. Supone que los compradores de Estados Unidos pagan la mitad del recargo y que Chile pierde unos US$ 880 millones en 2027. Es un cálculo propio, no una estimación oficial.",
+   "why": "Todo depende del supuesto. Si Chile tuviera que asumir el recargo completo, la pérdida sería el doble. Cuando leas una cifra así, busca primero qué supone.",
+   "concept": "Incidencia de un arancel",
+   "source": "El Mostrador, columna de opinión",
+   "url": "https://www.elmostrador.cl/noticias/opinion/columnas/2027/01/02/el-arancel-de-trump-al-cobre-puede-costarle-a-chile-dos-decimas-del-pib/"
+  },
+  {
    "id": "2026-12-31-industria",
    "zone": "chile",
    "date": "2026-12-31",
@@ -700,17 +752,6 @@
    "concept": "Tipo de cambio",
    "source": "FXStreet",
    "url": "https://www.fxstreet.es/news/precio-del-dolar-en-chile-hoy-el-peso-chileno-cae-a-minimos-de-12-dias-tras-los-ataques-de-estados-unidos-a-cuba-202612281504"
-  },
-  {
-   "id": "2026-12-28-minimo",
-   "zone": "chile",
-   "date": "2026-12-28",
-   "title": "El sueldo mínimo sube el 1 de enero, pero falta la cifra",
-   "what": "Hoy es de $553.553. La ley lo reajusta según la inflación acumulada desde mayo hasta diciembre de 2026. Como falta conocer el IPC de diciembre, el monto oficial se fijará por decreto a más tardar el 15 de enero.",
-   "why": "Un reajuste igual a la inflación mantiene el poder de compra, no lo aumenta. Lo que alguien gana en pesos y lo que puede comprar son cosas distintas.",
-   "concept": "Salario real",
-   "source": "Mala Espina",
-   "url": "https://www.malaespinacheck.cl/pais/2026/12/28/sueldo-minimo-2027-cuanto-subira-en-enero-que-otros-montos-aumentaran-y-por-que-aun-no-hay-cifra-oficial/"
   },
   {
    "id": "2026-12-31-china",
