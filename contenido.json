@@ -754,6 +754,17 @@
    "url": "https://www.fxstreet.es/news/precio-del-dolar-en-chile-hoy-el-peso-chileno-cae-a-minimos-de-12-dias-tras-los-ataques-de-estados-unidos-a-cuba-202612281504"
   },
   {
+   "id": "2027-01-01-corea",
+   "zone": "mundo",
+   "date": "2027-01-01",
+   "title": "Más de la mitad de lo que exporta Corea son chips",
+   "what": "Corea del Sur exportó US$ 141.300 millones en diciembre, un récord. De eso, unos US$ 74.450 millones fueron chips, empujados por la inteligencia artificial. En todo 2026 sus exportaciones crecieron 68%.",
+   "why": "Depender tanto de un producto es muy bueno mientras dura el auge y riesgoso cuando termina. Chile conoce bien ese problema con el cobre.",
+   "concept": "Concentración de exportaciones",
+   "source": "The Korea Times, en inglés",
+   "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+  },
+  {
    "id": "2026-12-31-china",
    "zone": "mundo",
    "date": "2026-12-31",
@@ -796,17 +807,6 @@
    "concept": "Activo refugio",
    "source": "WKZO, con información de Reuters, en inglés",
    "url": "https://wkzo.com/2026/12/28/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/"
-  },
-  {
-   "id": "2026-12-18-boj",
-   "zone": "mundo",
-   "date": "2026-12-18",
-   "title": "Japón lleva su tasa a 1,5%",
-   "what": "El Banco de Japón la subió con siete votos a favor y dos en contra. Los dos consejeros que se opusieron preferían esperar: uno quería ver mejor el efecto de las alzas anteriores, y al otro le preocupaba la incertidumbre.",
-   "why": "Japón pasó décadas con tasas cercanas a cero. Si allá suben, a sus inversionistas les conviene más dejar el dinero en casa, y eso puede encarecer el crédito en otros países.",
-   "concept": "Tasa de política monetaria",
-   "source": "Banco de Japón, en inglés",
-   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
   }
  ],
  "conceptos": [
